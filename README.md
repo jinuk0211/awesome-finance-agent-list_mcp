@@ -234,6 +234,7 @@ The following integrations are derived from the GitHub repositories you provided
     - **Setup**:  
       - Follow individual server instructions for API keys and dependencies.[](https://www.one-fs.com/p/fintechs-next-ai-upgrade-why-mcp)
     - **Use Case Example**: An AI could automate trades on Zerodha’s platform.
+- **[IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp)** — MIT-licensed hosted MCP servers (`https://imbawallet.com/mcp/docs` keyless + `https://imbawallet.com/mcp/spend` Ed25519 prepaid) and OpenAPI 3.0.3 (`https://api-docs.imbawallet.com/agent`) for spend-capped virtual Visa/Mastercard cards, 150+ country travel eSIMs, ~20,000 gift cards, and KYT risk checks with zero crypto-withdrawal endpoints.
 
 ### Additional Insights from Web Sources
 - **Microsoft Dynamics 365 ERP MCP Server**:  
